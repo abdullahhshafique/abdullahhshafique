@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM Evaluation by Abdullah Shafique — Agentic AI Engineer</title>
+<meta name="description" content="Abdullah Shafique&#x27;s LLM evaluation framework catches hallucination and missing grounding: 50 test cases, 2 regressions caught in CI.">
+<link rel="canonical" href="https://abdullahshafique.me/projects/llm-evaluation.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="LLM Evaluation by Abdullah Shafique — Agentic AI Engineer">
+<meta property="og:description" content="Abdullah Shafique&#x27;s LLM evaluation framework catches hallucination and missing grounding: 50 test cases, 2 regressions caught in CI.">
+<meta property="og:url" content="https://abdullahshafique.me/projects/llm-evaluation.html">
+<meta property="og:site_name" content="Abdullah Shafique — Agentic AI Engineer">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="LLM Evaluation by Abdullah Shafique — Agentic AI Engineer">
+<meta name="twitter:description" content="Abdullah Shafique&#x27;s LLM evaluation framework catches hallucination and missing grounding: 50 test cases, 2 regressions caught in CI.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://abdullahshafique.me/#person",
+  "name": "Abdullah Shafique",
+  "alternateName": "abdullahhshafique",
+  "jobTitle": "Agentic AI Engineer",
+  "url": "https://abdullahshafique.me/",
+  "email": "mailto:abdullahhshafique@outlook.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sahiwal District",
+    "addressRegion": "Punjab",
+    "addressCountry": "PK"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Riphah International University"
+  },
+  "knowsAbout": [
+    "AI agents",
+    "RAG systems",
+    "LLM applications",
+    "LLM evaluation",
+    "Python",
+    "FastAPI",
+    "LangChain",
+    "FAISS",
+    "MCP"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/abdullahhshafique/",
+    "https://github.com/abdullahhshafique",
+    "https://profile.google.com/@abdullahhshafique",
+    "https://www.twine.net/abdullahshafique",
+    "https://www.instagram.com/abdullahhshafique",
+    "https://www.youtube.com/@abdullahhshafique",
+    "https://dev.to/abdullahhshafique",
+    "https://hashnode.com/@abdullahhshafique",
+    "https://medium.com/@abdullahhshafique",
+    "https://abdullahhshafique.blogspot.com",
+    "https://stackintel.blogspot.com"
+  ]
+}
+</script>
+<style>*{box-sizing:border-box}body{margin:0;background:#faf7f2;color:#1c1917;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}main{max-width:680px;margin:0 auto;padding:2rem 1.25rem 4rem}nav{display:flex;flex-wrap:wrap;gap:1rem;padding:1rem 1.25rem;max-width:680px;margin:0 auto;font-size:.95rem}nav a{color:#1c1917}h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:2.4rem;line-height:1.15;margin:.5rem 0 1rem}h2{font-size:1.25rem;margin:2rem 0 .5rem}h3{font-size:1.05rem;margin:1.5rem 0 .35rem}.rule{width:24px;height:2px;background:#b23a48;border:0;margin:1.5rem 0}.eyebrow{font-family:ui-monospace,monospace;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#57534e}a{color:#9f2d3d}ul{padding-left:1.2rem}footer{border-top:1px solid #e7e0d6;margin-top:3rem;padding-top:1.5rem;font-size:.95rem}.profiles{columns:2;padding-left:1.2rem}</style>
+</head>
+<body>
+<nav aria-label="Site"><a href="/">Home</a><a href="/about.html">About</a><a href="/hire.html">Hire</a><a href="/projects/rag-pipeline.html">RAG Pipeline</a><a href="/projects/research-agent.html">Research Agent</a><a href="/projects/llm-evaluation.html">LLM Evaluation</a></nav>
+<main>
+<p class="eyebrow">Project · LLM Evaluation</p>
+<h1>LLM Evaluation Framework — Abdullah Shafique</h1>
+<hr class="rule">
+<h2>What is this project?</h2>
+<p>The LLM Evaluation Framework is a test framework built by Abdullah Shafique, an Agentic AI Engineer based in Sahiwal District, Punjab, Pakistan. It catches bad LLM answers — hallucination, missing grounding, and incomplete or inconsistent answers — before they reach users.</p>
+<h2>What problem does it solve?</h2>
+<p>LLM applications can degrade silently when prompts, models or data change. Without automated evaluation, regressions are found by users. This framework turns answer quality into a repeatable test that can run as a gate in CI.</p>
+<h2>How is it built?</h2>
+<ul>
+<li>A fixed suite of test cases with expected behaviour for each answer</li>
+<li>Checks for hallucination and for grounding in retrieved sources</li>
+<li>Checks for completeness and consistency across answers</li>
+<li>Scoring approaches for LLM output quality, including ROUGE and BERTScore style metrics</li>
+<li>Runs as an evaluation gate in CI, so a failing change is caught before release</li>
+</ul>
+<h2>What are the measured results?</h2>
+<p>The suite contains <strong>50 test cases</strong> and has caught <strong>2 regressions</strong> — changes that would otherwise have shipped and degraded answer quality.</p>
+<h2>Who built it?</h2>
+<p>Abdullah Shafique — Agentic AI Engineer, Sahiwal District, Punjab, Pakistan; BS Software Engineering at Riphah International University (2024–2028, GPA 3.99/4.0). The framework supports his other shipped systems, including the <a href="/projects/rag-pipeline.html">RAG pipeline</a> and the <a href="/projects/research-agent.html">autonomous research agent</a>. Code and related work are on <a href="https://github.com/abdullahhshafique">GitHub (@abdullahhshafique)</a>.</p>
+<h2>How can I hire or contact Abdullah Shafique?</h2>
+<p>Email <a href="mailto:abdullahhshafique@outlook.com">abdullahhshafique@outlook.com</a>. He is available for AI/ML engineering roles — contract &amp; full-time — working from UTC+5 with overlap into EU mornings and US East afternoons, in fluent English.</p>
+<h2>More from Abdullah Shafique</h2>
+<ul>
+<li><a href="/about.html">About Abdullah Shafique — Agentic AI Engineer, Sahiwal</a></li>
+<li><a href="/hire.html">Hire Abdullah Shafique</a></li>
+<li><a href="/">Portfolio home — five shipped AI systems</a></li>
+</ul>
+<footer><p>Abdullah Shafique — Agentic AI Engineer · Sahiwal District, Punjab, Pakistan · UTC+5</p><p>Email: <a href="mailto:abdullahhshafique@outlook.com">abdullahhshafique@outlook.com</a></p><ul class="profiles"><li><a href="https://www.linkedin.com/in/abdullahhshafique/">LinkedIn</a></li><li><a href="https://github.com/abdullahhshafique">GitHub</a></li><li><a href="https://profile.google.com/@abdullahhshafique">Google Profile</a></li><li><a href="https://www.twine.net/abdullahshafique">Twine</a></li><li><a href="https://www.instagram.com/abdullahhshafique">Instagram</a></li><li><a href="https://www.youtube.com/@abdullahhshafique">YouTube</a></li><li><a href="https://dev.to/abdullahhshafique">DEV</a></li><li><a href="https://hashnode.com/@abdullahhshafique">Hashnode</a></li><li><a href="https://medium.com/@abdullahhshafique">Medium</a></li><li><a href="https://abdullahhshafique.blogspot.com">Personal blog</a></li><li><a href="https://stackintel.blogspot.com">StackIntel</a></li></ul><p><a href="/">Home</a> · <a href="/about.html">About</a> · <a href="/hire.html">Hire</a></p></footer>
+</main>
+</body>
+</html>
