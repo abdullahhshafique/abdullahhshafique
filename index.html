@@ -22,7 +22,7 @@
   <meta name="twitter:image"       content="https://abdullahshafique.me/assets/og.jpg">
 
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Abdullah Shafique","jobTitle":"Agentic AI Engineer","url":"https://abdullahshafique.me/","email":"abdullahhshafique@outlook.com","alumniOf":"Riphah International University","knowsAbout":["LangGraph","LangChain","RAG","FastAPI","Groq","Python","LLM Evaluation","MCP"],"sameAs":["https://github.com/abdullahhshafique","https://www.linkedin.com/in/abdullahhshafique/","https://profile.google.com/@abdullahhshafique","https://www.youtube.com/@abdullahhshafique","https://abdullahhshafique.blogspot.com/","https://stackintel.blogspot.com/"]}
+  {"@context":"https://schema.org","@type":"Person","@id":"https://abdullahshafique.me/#person","name":"Abdullah Shafique","jobTitle":"Agentic AI Engineer","url":"https://abdullahshafique.me/","email":"abdullahhshafique@outlook.com","alumniOf":"Riphah International University","knowsAbout":["LangGraph","LangChain","RAG","FastAPI","Groq","Python","LLM Evaluation","MCP"],"sameAs":["https://www.linkedin.com/in/abdullahhshafique/","https://github.com/abdullahhshafique","https://profile.google.com/@abdullahhshafique","https://www.twine.net/abdullahshafique","https://www.instagram.com/abdullahhshafique","https://www.youtube.com/@abdullahhshafique","https://dev.to/abdullahhshafique","https://hashnode.com/@abdullahhshafique","https://medium.com/@abdullahhshafique","https://abdullahhshafique.blogspot.com","https://stackintel.blogspot.com"]}
   </script>
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"WebSite","name":"Abdullah Shafique","url":"https://abdullahshafique.me/"}
@@ -63,7 +63,8 @@
         <li><a href="#production">Prod</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a href="https://github.com/abdullahhshafique" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a></li>
-        <li><a href="#contact" class="nav-hire">Hire Me &#8599;</a></li>
+        <li><a href="/about.html">Profile</a></li>
+        <li><a href="/hire.html" class="nav-hire">Hire Me &#8599;</a></li>
       </ul>
       <button id="hbg" class="hbg" aria-label="Toggle navigation menu" aria-controls="mobMenu" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -86,6 +87,8 @@
   <a href="#mcp"           onclick="closeMob()">MCP</a>
   <a href="#production"    onclick="closeMob()">Prod</a>
   <a href="#contact"       onclick="closeMob()">Contact</a>
+  <a href="/about.html" onclick="closeMob()">Profile</a>
+  <a href="/hire.html" onclick="closeMob()">Hire Me</a>
   <a href="https://github.com/abdullahhshafique" target="_blank" rel="noopener noreferrer" onclick="closeMob()" style="color: var(--pink);">GitHub ↗</a>
   <a href="https://github.com/abdullahhshafique/abdullahhshafique/blob/main/resume.pdf"
      target="_blank" rel="noopener noreferrer" class="mob-cv" onclick="closeMob()">⬇ Download CV</a>
@@ -976,25 +979,22 @@
     <!-- ============================================================ -->
     <section id="proof">
       <div class="s-label rev">Proof</div>
-      <div class="s-title rev">TRUST <span class="ac">SIGNALS</span><br><span class="gh">&amp; VALIDATION.</span></div>
+      <div class="s-title rev">MEASURED <span class="ac">OUTCOMES</span><br><span class="gh">FROM SHIPPED WORK.</span></div>
       <div class="proof-note rev">
-        <strong>Note:</strong> Real testimonials coming soon. In the meantime, here are measurable outcomes from shipped work.
+        Measurable outcomes from shipped work — every number below links to the system that produced it.
       </div>
       <div class="proof-grid rev">
         <div class="proof-card">
-          <div class="stars">&#x2605;&#x2605;&#x2605;&#x2605;&#x2605;</div>
           <p class="pq"><strong>Recall@5: 0.91</strong> on PDF Knowledge Assistant. Measured over 220 distinct queries. The metrics-first approach meant debugging was trivial—always knew exactly what changed.</p>
-          <div class="pa"><div class="pa-av">M</div><div><div class="pa-name">Measurable Outcome</div><div class="pa-role">PDF Knowledge Assistant</div></div></div>
+          <div class="pa"><div class="pa-av">M</div><div><div class="pa-name">Measurable Outcome</div><div class="pa-role"><a href="/projects/rag-pipeline.html">PDF Knowledge Assistant — RAG pipeline</a></div></div></div>
         </div>
         <div class="proof-card">
-          <div class="stars">&#x2605;&#x2605;&#x2605;&#x2605;&#x2605;</div>
           <p class="pq"><strong>2 Regressions Caught</strong> by Regression Guard before production. That defensive engineering—automated testing + metrics—separates reliable teams from flaky ones.</p>
-          <div class="pa"><div class="pa-av">D</div><div><div class="pa-name">Defensive Engineering</div><div class="pa-role">LLM Eval Framework</div></div></div>
+          <div class="pa"><div class="pa-av">D</div><div><div class="pa-name">Defensive Engineering</div><div class="pa-role"><a href="/projects/llm-evaluation.html">LLM Eval Framework</a></div></div></div>
         </div>
         <div class="proof-card">
-          <div class="stars">&#x2605;&#x2605;&#x2605;&#x2605;&#x2605;</div>
           <p class="pq"><strong>5 Systems Shipped</strong>. Agents, RAG, evaluation, monitoring. Each one has live metrics, error handling, and a deployed endpoint. Not just ideas—actual production code.</p>
-          <div class="pa"><div class="pa-av">S</div><div><div class="pa-name">Shipped Work</div><div class="pa-role">Across 5 AI Systems</div></div></div>
+          <div class="pa"><div class="pa-av">S</div><div><div class="pa-name">Shipped Work</div><div class="pa-role"><a href="/projects/research-agent.html">Across 5 AI Systems — research agent</a></div></div></div>
         </div>
       </div>
       <div class="gh-metrics rev">
@@ -1293,6 +1293,29 @@
       </div>
     </section>
 
+
+    <!-- ============================================================ -->
+    <!-- ===== ANSWERS / FAQ ===== -->
+    <!-- ============================================================ -->
+    <section id="answers">
+      <div class="s-label rev">Answers</div>
+      <div class="s-title rev">ABDULLAH SHAFIQUE,<br><span class="gh">IN SHORT.</span></div>
+      <div class="proof-grid rev">
+        <div class="proof-card">
+          <h3>Who is Abdullah Shafique?</h3>
+          <p class="pq">Abdullah Shafique is an Agentic AI Engineer based in Sahiwal District, Punjab, Pakistan. He builds autonomous agents, RAG systems and LLM applications with Python, FastAPI and LangChain, and studies BS Software Engineering at Riphah International University (2024–2028, GPA 3.99/4.0). Before software, he spent six years as a professional graphic designer. More on the <a href="/about.html">about page</a>.</p>
+        </div>
+        <div class="proof-card">
+          <h3>What can Abdullah Shafique build?</h3>
+          <p class="pq">Production AI systems with measured outcomes: <a href="/projects/research-agent.html">research agents</a> with tool recovery and fallbacks, <a href="/projects/rag-pipeline.html">RAG pipelines</a> with page-level citations (Recall@5 0.91 over 220 test queries), <a href="/projects/llm-evaluation.html">LLM evaluation gates</a> in CI (50 test cases, 2 regressions caught), pipeline observability, and MCP tool integrations.</p>
+        </div>
+        <div class="proof-card">
+          <h3>How can I hire or contact Abdullah Shafique?</h3>
+          <p class="pq">Email <a href="mailto:abdullahhshafique@outlook.com">abdullahhshafique@outlook.com</a>. He is available for AI/ML engineering roles — contract &amp; full-time — working from UTC+5 with overlap into EU mornings and US East afternoons, in fluent English. Details on the <a href="/hire.html">hire page</a>.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- ============================================================ -->
     <!-- ===== CONTACT ===== -->
     <!-- ============================================================ -->
@@ -1334,7 +1357,7 @@
   <!-- ===== FOOTER ===== -->
   <!-- ============================================================ -->
   <footer>
-    <p>&#xA9; <span id="yr"></span> <span>Abdullah Shafique</span> — Agentic AI Engineer · Pakistan</p>
+    <p>&#xA9; <span id="yr"></span> <span>Abdullah Shafique</span> — Agentic AI Engineer · Sahiwal District, Punjab, Pakistan · <a href="/about.html">About</a> · <a href="/hire.html">Hire</a></p>
     <p>⚡ 2.1s p95 latency · 5 agents · 0 incidents in 90 days · MCP integrated</p>
     <p>Built with Three.js WebGL shaders, GSAP &amp; Bebas Neue ·
        <a href="https://github.com/abdullahhshafique/abdullahhshafique" target="_blank" rel="noopener noreferrer">view source &#8599;</a></p>

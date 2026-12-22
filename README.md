@@ -4,7 +4,7 @@ Agentic AI Engineer based in Sahiwal District, Punjab, Pakistan; builds autonomo
 
 Portfolio: https://abdullahshafique.me · LinkedIn: https://linkedin.com/in/abdullahhshafique · Google Search Profile: https://profile.google.com/@abdullahhshafique · Personal blog: https://abdullahhshafique.blogspot.com
 
-🎯 Currently: building agentic AI systems. Open to Software Engineering internships — Summer 2027.
+🎯 Currently: building agentic AI systems — autonomous agents, RAG pipelines and LLM evaluation, measured end to end. Portfolio: https://abdullahshafique.me
 
 ## Featured projects
 
