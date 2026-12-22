@@ -245,12 +245,13 @@ window.toggleMob = function() {
        ==================================================== */
     function countUp(el, target, duration) {
         var su = el.querySelector('.sunit') ? el.querySelector('.sunit').outerHTML : '';
+        var decimals = parseInt(el.dataset.decimals || '0', 10);
         var t0 = performance.now();
 
         function tick(now) {
             var t = Math.min((now - t0) / duration, 1);
             var v = 1 - Math.pow(1 - t, 3);
-            el.innerHTML = Math.round(target * v) + su;
+            el.innerHTML = (target * v).toFixed(decimals) + su;
             if (t < 1) requestAnimationFrame(tick);
         }
         requestAnimationFrame(tick);
@@ -260,7 +261,7 @@ window.toggleMob = function() {
         entries.forEach(function(en) {
             if (en.isIntersecting) {
                 en.target.querySelectorAll('.snum[data-target]').forEach(function(el) {
-                    countUp(el, parseInt(el.dataset.target, 10), 1500);
+                    countUp(el, parseFloat(el.dataset.target), 1500);
                 });
                 countObs.unobserve(en.target);
             }
